@@ -1,0 +1,236 @@
+.loginModal {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.loginHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.loginHeaderSlot {
+    flex: 1;
+}
+
+.loginHeaderTextWrapper {
+    display: flex;
+    align-items: center;
+}
+
+.loginTitle {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.loginActionWrapper {
+    display: flex;
+    align-items: center;
+}
+
+.loginCloseButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.loginBody {
+    padding: 24px;
+}
+
+.loginMainContainer {
+    width: 100%;
+}
+
+.loginSectionTitle {
+    margin-bottom: 20px;
+}
+
+.loginQuestion {
+    margin: 0;
+    font-size: 18px;
+}
+
+.otpSection {
+    width: 100%;
+}
+
+.phoneInputWrapper {
+    display: flex;
+    width: 100%;
+}
+
+.countryCodeContainer {
+    width: 35%;
+}
+
+.countryCodeBox {
+    height: 56px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+}
+
+.inputLabel {
+    display: block;
+    font-size: 12px;
+    color: #666;
+}
+
+.countryCodeContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.countryCode {
+    font-size: 15px;
+}
+
+.dropdownIcon {
+    font-size: 20px;
+}
+
+.mobileInputContainer {
+    flex: 1;
+}
+
+.mobileInputBox {
+    position: relative;
+    height: 56px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 0 8px 8px 0;
+}
+
+.mobileInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.passkeyInputButton {
+    position: absolute;
+    right: 8px;
+    bottom: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.passkeyIcon {
+    width: 24px;
+    height: 24px;
+}
+
+.supportingText {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: #777;
+}
+
+.recaptchaSection {
+    margin: 20px 0;
+}
+
+.recaptchaContainer {
+    display: flex;
+    justify-content: center;
+}
+
+.otpButtonSection {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.continueButtonWrapper {
+    position: relative;
+}
+
+.continueButton {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.disabledActionLayer {
+    display: none;
+}
+
+.passkeyButtonWrapper {
+    width: 100%;
+}
+
+.passkeyButton {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+.buttonIcon {
+    width: 20px;
+    height: 20px;
+}
+
+.separator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.googleSigninWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 5px;
+    background: #cccccc;
+}
+
+.googleSigninButton {
+
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+}
+
+.termsAndConditions {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+}
+
+.termsLink {
+    color: #e53935;
+    text-decoration: none;
+}
+
+.termsLink:hover {
+    text-decoration: underline;
+}

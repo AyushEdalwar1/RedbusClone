@@ -1,0 +1,64 @@
+.layout {
+    min-height: 100vh;
+}
+
+.body {
+    display: flex;
+}
+
+.content {
+    flex: 1;
+}
+
+
+/* =========================
+   SIDEBAR OVERLAY
+========================= */
+
+.overlay {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+}
+
+
+/* =========================
+   DARK BACKDROP
+========================= */
+
+.backdrop {
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    z-index: 1000;
+}
+
+
+/* =========================
+   RIGHT SIDEBAR
+========================= */
+
+.sidebarContainer {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 360px;
+    height: 100vh;
+
+    background: white;
+
+    z-index: 1001;
+
+    overflow-y: auto;
+
+    scrollbar-width: none;
+
+    box-shadow: -4px 0 12px rgba(0, 0, 0, 0.2);
+}
